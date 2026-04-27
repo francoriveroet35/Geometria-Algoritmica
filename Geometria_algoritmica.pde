@@ -13,14 +13,14 @@ void draw() {
 //Vertice Inferior Izquierdo
     line(0, i*sepy, i*sepx, height);
 
-//Vertice 
+//Vertice Superior Derecho
     line(width, i*sepy, i*sepx, 0);
 
-//Vertice    
-   // line(0, height - i * sepy, i*sepx, 0);
+//Vertice Superior Izquierda   
+   line(0, height - i * sepy, i*sepx, 0);
     
-//Vertice     
-    //line(width, i * sepy, width - i * sepx, height);
+//Vertice Inferior Derecho    
+    line(width, i * sepy, width - i * sepx, height);
   }  
  
 }
